@@ -21,6 +21,7 @@ class UiHelper {
       child: Padding(
         padding: const EdgeInsets.only(left: 15),
         child: TextField(
+          style: TextStyle(fontFamily: 'inter',),
           controller: controller,
           obscureText: tohide,
           keyboardType: textinputtype,

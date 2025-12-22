@@ -46,6 +46,7 @@ class SearchScreen extends StatelessWidget {
                     hintText: 'Search',
                     prefixIcon: Icon(CupertinoIcons.search, color: Colors.grey),
                     hintStyle: TextStyle(
+                      fontFamily: 'inter',
                       fontSize: 16,
                       color: Colors.grey,
                       fontWeight: FontWeight.normal,
@@ -76,6 +77,7 @@ class SearchScreen extends StatelessWidget {
                     SizedBox(width: 4),
                     UiHelper.CustomText(
                       text: 'IGTV',
+                      fontfamily: 'inter',
                       color: Colors.white,
                       fontsize: 14,
                       fontweight: FontWeight.w600,
@@ -97,6 +99,7 @@ class SearchScreen extends StatelessWidget {
                     Icon(Icons.shopping_bag, size: 17),
                     UiHelper.CustomText(
                       text: 'Shop',
+                      fontfamily: 'inter',
                       color: Colors.white,
                       fontsize: 14,
                       fontweight: FontWeight.w600,
@@ -122,6 +125,7 @@ class SearchScreen extends StatelessWidget {
                       fontweight: FontWeight.w600,
                     ),
                   ],
+
                 ),
               ),
               SizedBox(width: 5),
@@ -137,6 +141,7 @@ class SearchScreen extends StatelessWidget {
                   children: [
                     UiHelper.CustomText(
                       text: 'Sports',
+                      fontfamily: 'inter',
                       color: Colors.white,
                       fontsize: 14,
                       fontweight: FontWeight.w600,
@@ -157,6 +162,7 @@ class SearchScreen extends StatelessWidget {
                   children: [
                     UiHelper.CustomText(
                       text: 'Auto',
+                      fontfamily: 'inter',
                       color: Colors.white,
                       fontsize: 14,
                       fontweight: FontWeight.w600,

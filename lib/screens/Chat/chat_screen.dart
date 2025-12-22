@@ -72,6 +72,7 @@ class ChatScreen extends StatelessWidget {
               'aman_dodera',
               style: TextStyle(
                 fontSize: 16,
+                fontFamily: 'inter',
                 fontWeight: FontWeight.w600,
                 color: Color(0XFFF9F9F9),
               ),
@@ -102,7 +103,10 @@ class ChatScreen extends StatelessWidget {
                     controller: searchcontroller,
                     decoration: InputDecoration(
                       hintText: "Search",
-                      hintStyle: TextStyle(color: Colors.grey),
+                      hintStyle: TextStyle(
+                        fontFamily: 'inter',
+                        color: Colors.grey,
+                      ),
                       prefixIcon: Icon(
                         Icons.search_outlined,
                         color: Colors.grey,
@@ -126,12 +130,17 @@ class ChatScreen extends StatelessWidget {
                   ),
                   title: Text(
                     chatarray[index]['name'].toString(),
-                    style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
+                    style: TextStyle(
+                      fontFamily: 'inter',
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                   subtitle: Text(
                     chatarray[index]['lastmsg'].toString(),
                     style: TextStyle(
                       fontSize: 13,
+                      fontFamily: 'inter',
                       fontWeight: FontWeight.w400,
                       color: Colors.grey,
                     ),
@@ -159,7 +168,10 @@ class ChatScreen extends StatelessWidget {
             children: [
               Icon(Icons.camera_alt_outlined, color: Color(0XFF3897F0)),
               SizedBox(width: 10),
-              Text('Camera', style: TextStyle(color: Color(0XFF3897F0))),
+              Text(
+                'Camera',
+                style: TextStyle(fontFamily: 'inter', color: Color(0XFF3897F0)),
+              ),
             ],
           ),
         ),

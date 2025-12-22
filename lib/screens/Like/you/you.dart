@@ -16,7 +16,7 @@ class YouScreen extends StatelessWidget {
             color: Colors.black,
             child: Padding(
               padding: const EdgeInsets.only(top: 12,left: 20),
-              child: Text('Follow Request',style: TextStyle(fontSize: 15,color: Color(0XFFF9F9F9)),),
+              child: Text('Follow Request',style: TextStyle(fontFamily: 'inter',fontSize: 15,color: Color(0XFFF9F9F9)),),
             ),
           ),
           SizedBox(height: 10,),
@@ -30,13 +30,13 @@ class YouScreen extends StatelessWidget {
                 Row(
                   children: [
                     SizedBox(width: 20,),
-                    Text('New',style: TextStyle(fontSize: 15,color: Color(0XFFF9F9F9)),),
+                    Text('New',style: TextStyle(fontFamily: 'inter',fontSize: 15,color: Color(0XFFF9F9F9)),),
                   ],
                 ),
                 SizedBox(height: 10,),
                 ListTile(
                   leading: UiHelper.CustomImage(imageurl: 'you1.png'),
-                  title: Text('karennne liked your photo. 1h',style: TextStyle(fontSize: 13,color: Colors.white),),
+                  title: Text('karennne liked your photo. 1h',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
                   trailing: UiHelper.CustomImage(imageurl: 'youimg1.png'),
                 )
               ],
@@ -53,13 +53,13 @@ class YouScreen extends StatelessWidget {
                 Row(
                   children: [
                     SizedBox(width: 20,),
-                    Text('Today',style: TextStyle(fontSize: 15,color: Color(0XFFF9F9F9)),),
+                    Text('Today',style: TextStyle(fontFamily: 'inter',fontSize: 15,color: Color(0XFFF9F9F9)),),
                   ],
                 ),
                 SizedBox(height: 10,),
                 ListTile(
                   leading: UiHelper.CustomImage(imageurl: 'you2.png'),
-                  title: Text('kiero_d, zackjohn and 26 others liked your photo. 3h',style: TextStyle(fontSize: 13,color: Colors.white),),
+                  title: Text('kiero_d, zackjohn and 26 others liked your photo. 3h',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
                   trailing: UiHelper.CustomImage(imageurl: 'youimg1.png'),
                 )
               ],
@@ -70,19 +70,19 @@ class YouScreen extends StatelessWidget {
           Row(
             children: [
               SizedBox(width: 20,),
-              Text('This Week',style: TextStyle(fontSize: 15,color: Color(0XFFF9F9F9)),),
+              Text('This Week',style: TextStyle(fontFamily: 'inter',fontSize: 15,color: Color(0XFFF9F9F9)),),
             ],
           ),
           SizedBox(height: 10,),
           ListTile(
             leading: UiHelper.CustomImage(imageurl: 'you3.png'),
-            title: Text('craig_love mentioned you in a comment: @jacob_w exactly.. \n💫 2d',style: TextStyle(fontSize: 13,color: Colors.white),),
+            title: Text('craig_love mentioned you in a comment: @jacob_w exactly.. \n💫 2d',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
             trailing: UiHelper.CustomImage(imageurl: 'youimg2.png'),
           ),
           SizedBox(height: 10,),
           ListTile(
             leading: UiHelper.CustomImage(imageurl: 'you4.png'),
-            title: Text('martini_rond started following you. 3d',style: TextStyle(fontSize: 13,color: Colors.white),),
+            title: Text('martini_rond started following you. 3d',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
             trailing: SizedBox(
               height: 30,
               width: 110,
@@ -91,13 +91,13 @@ class YouScreen extends StatelessWidget {
                     backgroundColor: Colors.black,
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(5)),
                   ),
-                  child: Text('Message',style: TextStyle(fontSize: 13,color: Colors.white),)),
+                  child: Text('Message',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),)),
             ),
           ),
           SizedBox(height: 10,),
           ListTile(
             leading: UiHelper.CustomImage(imageurl: 'you5.png'),
-            title: Text('maxjacobson started following you. 3d',style: TextStyle(fontSize: 13,color: Colors.white),),
+            title: Text('maxjacobson started following you. 3d',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
             trailing: SizedBox(
               height: 30,
               width: 110,
@@ -112,7 +112,7 @@ class YouScreen extends StatelessWidget {
           SizedBox(height: 10,),
           ListTile(
             leading: UiHelper.CustomImage(imageurl: 'you6.png'),
-            title: Text('maxjacobson started following you. 3d',style: TextStyle(fontSize: 13,color: Colors.white),),
+            title: Text('maxjacobson started following you. 3d',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),),
             trailing: SizedBox(
               height: 30,
               width: 110,
@@ -121,7 +121,7 @@ class YouScreen extends StatelessWidget {
                     backgroundColor: Color(0XFF3797EF),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(5)),
                   ),
-                  child: Text('Follow',style: TextStyle(fontSize: 13,color: Colors.white),)),
+                  child: Text('Follow',style: TextStyle(fontFamily: 'inter',fontSize: 13,color: Colors.white),)),
             ),
           ),
 

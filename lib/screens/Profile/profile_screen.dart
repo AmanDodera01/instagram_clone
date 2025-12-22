@@ -24,7 +24,7 @@ class ProfileScreen extends StatelessWidget {
           children: [
             Icon(CupertinoIcons.lock_fill, size: 15),
             SizedBox(width: 2),
-            Text('aman_dodera', style: TextStyle(fontSize: 16)),
+            Text('aman_dodera', style: TextStyle(fontFamily: 'inter',fontSize: 16)),
           ],
         ),
         centerTitle: true,
@@ -63,6 +63,7 @@ class ProfileScreen extends StatelessWidget {
                         '54',
                         style: TextStyle(
                           fontSize: 16,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -70,6 +71,7 @@ class ProfileScreen extends StatelessWidget {
                         'Post',
                         style: TextStyle(
                           fontSize: 13,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w400,
                         ),
                       ),
@@ -82,6 +84,7 @@ class ProfileScreen extends StatelessWidget {
                         '834',
                         style: TextStyle(
                           fontSize: 16,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -89,6 +92,7 @@ class ProfileScreen extends StatelessWidget {
                         'Followers',
                         style: TextStyle(
                           fontSize: 13,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w400,
                         ),
                       ),
@@ -101,6 +105,7 @@ class ProfileScreen extends StatelessWidget {
                         '162',
                         style: TextStyle(
                           fontSize: 16,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -108,6 +113,7 @@ class ProfileScreen extends StatelessWidget {
                         'Following',
                         style: TextStyle(
                           fontSize: 13,
+                          fontFamily: 'inter',
                           fontWeight: FontWeight.w400,
                         ),
                       ),
@@ -129,12 +135,12 @@ class ProfileScreen extends StatelessWidget {
                 children: [
                   Text(
                     'Aman Dodera',
-                    style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+                    style: TextStyle(fontFamily: 'inter',fontSize: 14, fontWeight: FontWeight.w600),
                   ),
                   SizedBox(height: 2),
                   Text(
                     'Flutter developer at @pikselcreators.',
-                    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w400),
+                    style: TextStyle(fontFamily: 'inter',fontSize: 12, fontWeight: FontWeight.w400),
                   ),
                 ],
               ),
@@ -150,7 +156,7 @@ class ProfileScreen extends StatelessWidget {
                   borderRadius: BorderRadius.circular(6),
                 ),
               ),
-              child: Text('Edit Profile',style: TextStyle(color: Colors.white),),
+              child: Text('Edit Profile',style: TextStyle(fontFamily: 'inter',color: Colors.white),),
             ),
           ),
           SizedBox(height: 20),
@@ -173,7 +179,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     SizedBox(height: 4,),
-                    Text('New',style: TextStyle(fontSize: 12,fontWeight: FontWeight.w400),)
+                    Text('New',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
                   ],
                 ),
                 SizedBox(width: 15,),
@@ -191,7 +197,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     SizedBox(height: 4,),
-                    Text('Friends',style: TextStyle(fontSize: 12,fontWeight: FontWeight.w400),)
+                    Text('Friends',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
                   ],
                 ),
                 SizedBox(width: 15,),
@@ -209,7 +215,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     SizedBox(height: 4,),
-                    Text('Sport',style: TextStyle(fontSize: 12,fontWeight: FontWeight.w400),)
+                    Text('Sport',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
                   ],
                 ),
                 SizedBox(width: 15,),
@@ -227,7 +233,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     SizedBox(height: 4,),
-                    Text('Design',style: TextStyle(fontSize: 12,fontWeight: FontWeight.w400),)
+                    Text('Design',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
                   ],
                 ),
               ],

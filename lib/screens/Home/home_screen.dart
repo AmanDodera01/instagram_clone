@@ -75,7 +75,7 @@ class HomeScreen extends StatelessWidget {
                     padding: const EdgeInsets.only(top: 8.0,left: 6,right: 20),
                     child: Text(
                       arrProfile[index]['name'].toString(),
-                      style: TextStyle(fontSize: 12),
+                      style: TextStyle(fontFamily: 'inter',fontSize: 12),
                     ),
                   );
                 },
@@ -91,10 +91,11 @@ class HomeScreen extends StatelessWidget {
             alignment: Alignment.center,
             child: ListTile(
               leading: UiHelper.CustomImage(imageurl: 'profile5.png'),
-              title: Text('karennne', style: TextStyle(fontSize: 13)),
+              title: Text('karennne', style: TextStyle(fontFamily: 'inter',fontSize: 13)),
               subtitle: Text(
                 'Tokyo, Japan',
                 style: TextStyle(
+                  fontFamily: 'inter',
                   fontSize: 11,
                   color: Color(0XFFF9F9F9),
                 ),
@@ -129,13 +130,13 @@ class HomeScreen extends StatelessWidget {
               children: [
                 IconButton(onPressed: (){}, icon: UiHelper.CustomImage(imageurl: 'person1.png')),
                 SizedBox(width: 5),
-                UiHelper.CustomText(text: 'Liked by', color: Colors.white, fontsize: 13, fontweight: FontWeight.w400),
+                UiHelper.CustomText(text: 'Liked by', color: Colors.white,fontfamily: 'inter', fontsize: 13, fontweight: FontWeight.w400),
                 SizedBox(width: 4,),
-                UiHelper.CustomText(text: 'kieron_d', color: Colors.white, fontsize: 12, fontweight: FontWeight.w600),
+                UiHelper.CustomText(text: 'kieron_d', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w600),
                 SizedBox(width: 4,),
-                UiHelper.CustomText(text: 'and', color: Colors.white, fontsize: 12, fontweight: FontWeight.w400),
+                UiHelper.CustomText(text: 'and', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w400),
                 SizedBox(width: 4,),
-                UiHelper.CustomText(text: '44,686 others', color: Colors.white, fontsize: 12, fontweight: FontWeight.w600),
+                UiHelper.CustomText(text: '44,686 others', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w600),
               ],
             ),
           ),

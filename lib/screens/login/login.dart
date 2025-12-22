@@ -56,13 +56,13 @@ class Login extends StatelessWidget {
             ),
             Text(
               "OR",
-              style: TextStyle(color: Colors.grey,fontSize: 12, fontWeight: FontWeight.w400),
+              style: TextStyle(fontFamily: 'inter',color: Colors.grey,fontSize: 12, fontWeight: FontWeight.w400),
             ),
             SizedBox(height: 10,),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text("Don't have an account?",style: TextStyle(fontSize: 14,color: Colors.white),),
+                Text("Don't have an account?",style: TextStyle(fontFamily: 'inter',fontSize: 14,color: Colors.white),),
                 UiHelper.CustomeTextbutton(text: "Sign Up", callback: (){
                   Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>SignupScreen()));
                 })

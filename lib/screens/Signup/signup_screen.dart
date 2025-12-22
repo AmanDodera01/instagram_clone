@@ -48,7 +48,7 @@ class SignupScreen extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                UiHelper.CustomText(text: 'Already have an acoount.', color: Colors.white, fontsize: 14, fontweight: FontWeight.normal),
+                UiHelper.CustomText(text: 'Already have an acoount.', color: Colors.white,fontfamily: 'inter', fontsize: 14, fontweight: FontWeight.normal),
                 UiHelper.CustomeTextbutton(text: 'Sign In', callback: () {
                   Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Login()));
                 }),
