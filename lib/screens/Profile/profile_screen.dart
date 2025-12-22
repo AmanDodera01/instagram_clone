@@ -24,7 +24,10 @@ class ProfileScreen extends StatelessWidget {
           children: [
             Icon(CupertinoIcons.lock_fill, size: 15),
             SizedBox(width: 2),
-            Text('aman_dodera', style: TextStyle(fontFamily: 'inter',fontSize: 16)),
+            Text(
+              'aman_dodera',
+              style: TextStyle(fontFamily: 'inter', fontSize: 16),
+            ),
           ],
         ),
         centerTitle: true,
@@ -45,15 +48,18 @@ class ProfileScreen extends StatelessWidget {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Container( height: 80,
+                  Container(
+                    height: 80,
                     width: 80,
                     decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(50),
-                        border: Border.all(color: Colors.grey,width: 3)
+                      borderRadius: BorderRadius.circular(50),
+                      border: Border.all(color: Colors.grey, width: 3),
                     ),
                     child: CircleAvatar(
                       radius: 40,
-                      child: UiHelper.CustomImage(imageurl: 'profile_image.png'),
+                      child: UiHelper.CustomImage(
+                        imageurl: 'profile_image.png',
+                      ),
                     ),
                   ),
                   Column(
@@ -135,12 +141,20 @@ class ProfileScreen extends StatelessWidget {
                 children: [
                   Text(
                     'Aman Dodera',
-                    style: TextStyle(fontFamily: 'inter',fontSize: 14, fontWeight: FontWeight.w600),
+                    style: TextStyle(
+                      fontFamily: 'inter',
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                   SizedBox(height: 2),
                   Text(
                     'Flutter developer at @pikselcreators.',
-                    style: TextStyle(fontFamily: 'inter',fontSize: 12, fontWeight: FontWeight.w400),
+                    style: TextStyle(
+                      fontFamily: 'inter',
+                      fontSize: 12,
+                      fontWeight: FontWeight.w400,
+                    ),
                   ),
                 ],
               ),
@@ -156,7 +170,10 @@ class ProfileScreen extends StatelessWidget {
                   borderRadius: BorderRadius.circular(6),
                 ),
               ),
-              child: Text('Edit Profile',style: TextStyle(fontFamily: 'inter',color: Colors.white),),
+              child: Text(
+                'Edit Profile',
+                style: TextStyle(fontFamily: 'inter', color: Colors.white),
+              ),
             ),
           ),
           SizedBox(height: 20),
@@ -170,89 +187,126 @@ class ProfileScreen extends StatelessWidget {
                       height: 70,
                       width: 70,
                       decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(50),
-                          border: Border.all(color: Colors.grey,width: 2)
+                        borderRadius: BorderRadius.circular(50),
+                        border: Border.all(color: Colors.grey, width: 2),
                       ),
                       child: CircleAvatar(
-                        radius:30,backgroundColor: Colors.black,
+                        radius: 30,
+                        backgroundColor: Colors.black,
                         child: Icon(Icons.add),
                       ),
                     ),
-                    SizedBox(height: 4,),
-                    Text('New',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
+                    SizedBox(height: 4),
+                    Text(
+                      'New',
+                      style: TextStyle(
+                        fontFamily: 'inter',
+                        fontSize: 12,
+                        fontWeight: FontWeight.w400,
+                      ),
+                    ),
                   ],
                 ),
-                SizedBox(width: 15,),
+                SizedBox(width: 15),
                 Column(
                   children: [
-                    Container( height: 70,
+                    Container(
+                      height: 70,
                       width: 70,
                       decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(50),
-                          border: Border.all(color: Colors.grey,width: 2)
+                        borderRadius: BorderRadius.circular(50),
+                        border: Border.all(color: Colors.grey, width: 2),
                       ),
                       child: CircleAvatar(
-                        radius:30,backgroundColor: Colors.black,
+                        radius: 30,
+                        backgroundColor: Colors.black,
                         child: UiHelper.CustomImage(imageurl: 'story1.png'),
                       ),
                     ),
-                    SizedBox(height: 4,),
-                    Text('Friends',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
-                  ],
-                ),
-                SizedBox(width: 15,),
-                Column(
-                  children: [
-                    Container( height: 70,
-                      width: 70,
-                      decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(50),
-                          border: Border.all(color: Colors.grey,width: 2)
-                      ),
-                      child: CircleAvatar(
-                        radius:30,backgroundColor: Colors.black,
-                        child: UiHelper.CustomImage(imageurl: 'story2.png')
+                    SizedBox(height: 4),
+                    Text(
+                      'Friends',
+                      style: TextStyle(
+                        fontFamily: 'inter',
+                        fontSize: 12,
+                        fontWeight: FontWeight.w400,
                       ),
                     ),
-                    SizedBox(height: 4,),
-                    Text('Sport',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
                   ],
                 ),
-                SizedBox(width: 15,),
+                SizedBox(width: 15),
                 Column(
                   children: [
-                    Container( height: 70,
+                    Container(
+                      height: 70,
                       width: 70,
                       decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(50),
-                          border: Border.all(color: Colors.grey,width: 2)
+                        borderRadius: BorderRadius.circular(50),
+                        border: Border.all(color: Colors.grey, width: 2),
                       ),
                       child: CircleAvatar(
-                        radius:30,backgroundColor: Colors.black,
+                        radius: 30,
+                        backgroundColor: Colors.black,
+                        child: UiHelper.CustomImage(imageurl: 'story2.png'),
+                      ),
+                    ),
+                    SizedBox(height: 4),
+                    Text(
+                      'Sport',
+                      style: TextStyle(
+                        fontFamily: 'inter',
+                        fontSize: 12,
+                        fontWeight: FontWeight.w400,
+                      ),
+                    ),
+                  ],
+                ),
+                SizedBox(width: 15),
+                Column(
+                  children: [
+                    Container(
+                      height: 70,
+                      width: 70,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(50),
+                        border: Border.all(color: Colors.grey, width: 2),
+                      ),
+                      child: CircleAvatar(
+                        radius: 30,
+                        backgroundColor: Colors.black,
                         child: UiHelper.CustomImage(imageurl: 'story3.png'),
                       ),
                     ),
-                    SizedBox(height: 4,),
-                    Text('Design',style: TextStyle(fontFamily: 'inter',fontSize: 12,fontWeight: FontWeight.w400),)
+                    SizedBox(height: 4),
+                    Text(
+                      'Design',
+                      style: TextStyle(
+                        fontFamily: 'inter',
+                        fontSize: 12,
+                        fontWeight: FontWeight.w400,
+                      ),
+                    ),
                   ],
                 ),
               ],
             ),
           ),
           SizedBox(height: 10),
-          Container(height: 44,
+          Container(
+            height: 44,
             color: Colors.black,
             child: Padding(
-              padding: const EdgeInsets.only(left: 20,right: 20,top: 0),
+              padding: const EdgeInsets.only(left: 20, right: 20, top: 0),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
-                    IconButton(onPressed: (){}, icon: Icon(Icons.grid_on)),
-                    IconButton(onPressed: (){}, icon: UiHelper.CustomImage(imageurl: 'tags.png'))
+                  IconButton(onPressed: () {}, icon: Icon(Icons.grid_on)),
+                  IconButton(
+                    onPressed: () {},
+                    icon: UiHelper.CustomImage(imageurl: 'tags.png'),
+                  ),
                 ],
               ),
-
-
             ),
           ),
           Expanded(
