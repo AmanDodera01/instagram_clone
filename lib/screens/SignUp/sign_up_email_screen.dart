@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:instagram_clone/screens/SignIn/sign_up_email_screen.dart';
+import 'package:instagram_clone/screens/SignUp/set_password_screen.dart';
+import 'package:instagram_clone/screens/SignUp/sign_up_phone_screen.dart';
 
-import 'package:instagram_clone/widgets/uihelper.dart';
-
+import '../../widgets/uihelper.dart';
 import '../login/login.dart';
 
-class SignUpPhoneScreen extends StatelessWidget {
-  TextEditingController phonenumbercontroller = TextEditingController();
+class SignUpEmailScreen extends StatelessWidget {
+  TextEditingController emailcontroller = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -28,7 +28,7 @@ class SignUpPhoneScreen extends StatelessWidget {
             children: [
               SizedBox(width: 20),
               Text(
-                'What’s your mobile number?',
+                'What’s your email address?',
                 style: TextStyle(
                   fontSize: 16,
                   fontFamily: 'inter',
@@ -38,12 +38,12 @@ class SignUpPhoneScreen extends StatelessWidget {
               ),
             ],
           ),
-          SizedBox(height: 10),
+          SizedBox(height: 20),
           Row(
             children: [
               SizedBox(width: 20),
               Text(
-                'Enter the mobile number on which you can be \ncontacted. No one will see this on your profile',
+                'Enter the email address on which you can be \ncontacted. No one will see this on your profile.',
                 style: TextStyle(
                   fontSize: 13,
                   fontFamily: 'inter',
@@ -62,19 +62,10 @@ class SignUpPhoneScreen extends StatelessWidget {
               borderRadius: BorderRadius.circular(5),
             ),
             child: UiHelper.CustomTextField(
-              controller: phonenumbercontroller,
-              text: "Mobile number",
+              controller: emailcontroller,
+              text: "Email address",
               tohide: false,
-              textinputtype: TextInputType.number,
-            ),
-          ),
-          SizedBox(height: 20),
-          Text(
-            'You may receive WhatsApp and SMS notifications from us \n for security and login purposes.',
-            style: TextStyle(
-              fontFamily: 'inter',
-              fontSize: 12,
-              fontWeight: FontWeight.normal,
+              textinputtype: TextInputType.emailAddress,
             ),
           ),
           SizedBox(height: 20),
@@ -82,14 +73,19 @@ class SignUpPhoneScreen extends StatelessWidget {
             height: 44,
             width: 360,
             decoration: BoxDecoration(
-              color: Color(0XFF3897F0),
+              color: Color(0XFF263BF5),
               borderRadius: BorderRadius.circular(10),
             ),
             child: ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute(builder: (context) => SetPasswordScreen()),
+                );
+              },
               style: ElevatedButton.styleFrom(
                 foregroundColor: Colors.white,
-                backgroundColor: Color(0XFF3897F0),
+                backgroundColor: Color(0XFF263BF5),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadiusGeometry.circular(10),
                 ),
@@ -109,7 +105,7 @@ class SignUpPhoneScreen extends StatelessWidget {
               onPressed: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => SignUpEmailScreen()),
+                  MaterialPageRoute(builder: (context) => SignUpPhoneScreen()),
                 );
               },
               style: TextButton.styleFrom(
@@ -118,7 +114,7 @@ class SignUpPhoneScreen extends StatelessWidget {
                   borderRadius: BorderRadiusGeometry.circular(10),
                 ),
               ),
-              child: Text('Sign up with email address'),
+              child: Text('Sign up with phone number'),
             ),
           ),
         ],

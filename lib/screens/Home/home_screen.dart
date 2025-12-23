@@ -28,7 +28,10 @@ class HomeScreen extends StatelessWidget {
           ),
           IconButton(
             onPressed: () {
-              Navigator.push(context, MaterialPageRoute(builder: (context)=>ChatScreen()));
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => ChatScreen()),
+              );
             },
             icon: UiHelper.CustomImage(imageurl: 'share.png'),
           ),
@@ -49,7 +52,7 @@ class HomeScreen extends StatelessWidget {
                       width: 70,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(50),
-                        border: Border.all(color: Colors.red,width: 2)
+                        border: Border.all(color: Colors.red, width: 2),
                       ),
                       child: CircleAvatar(
                         radius: 35,
@@ -72,10 +75,14 @@ class HomeScreen extends StatelessWidget {
               child: ListView.builder(
                 itemBuilder: (context, index) {
                   return Padding(
-                    padding: const EdgeInsets.only(top: 8.0,left: 6,right: 20),
+                    padding: const EdgeInsets.only(
+                      top: 8.0,
+                      left: 6,
+                      right: 20,
+                    ),
                     child: Text(
                       arrProfile[index]['name'].toString(),
-                      style: TextStyle(fontFamily: 'inter',fontSize: 12),
+                      style: TextStyle(fontFamily: 'inter', fontSize: 12),
                     ),
                   );
                 },
@@ -91,7 +98,10 @@ class HomeScreen extends StatelessWidget {
             alignment: Alignment.center,
             child: ListTile(
               leading: UiHelper.CustomImage(imageurl: 'profile5.png'),
-              title: Text('karennne', style: TextStyle(fontFamily: 'inter',fontSize: 13)),
+              title: Text(
+                'karennne',
+                style: TextStyle(fontFamily: 'inter', fontSize: 13),
+              ),
               subtitle: Text(
                 'Tokyo, Japan',
                 style: TextStyle(
@@ -106,7 +116,7 @@ class HomeScreen extends StatelessWidget {
           Container(
             height: 375,
             width: double.infinity,
-            child: Image.asset('assets/images/post1.png',fit: BoxFit.cover,)
+            child: Image.asset('assets/images/post1.png', fit: BoxFit.cover),
             // UiHelper.CustomImage(imageurl: 'post1.png'),
           ),
           Padding(
@@ -114,13 +124,27 @@ class HomeScreen extends StatelessWidget {
             child: SizedBox(
               height: 40,
               width: double.infinity,
-              child: Row(children: [
-                IconButton(onPressed: () {}, icon: Icon(Icons.favorite_border,size: 26,)),
-                IconButton(onPressed: () {}, icon: UiHelper.CustomImage(imageurl: 'comment.png')),
-                IconButton(onPressed: () {}, icon: UiHelper.CustomImage(imageurl: 'share.png')),
-                Spacer(),
-                IconButton(onPressed: () {}, icon: Icon(Icons.bookmark_border,size: 26,)),
-              ],),
+              child: Row(
+                children: [
+                  IconButton(
+                    onPressed: () {},
+                    icon: Icon(Icons.favorite_border, size: 26),
+                  ),
+                  IconButton(
+                    onPressed: () {},
+                    icon: UiHelper.CustomImage(imageurl: 'comment.png'),
+                  ),
+                  IconButton(
+                    onPressed: () {},
+                    icon: UiHelper.CustomImage(imageurl: 'share.png'),
+                  ),
+                  Spacer(),
+                  IconButton(
+                    onPressed: () {},
+                    icon: Icon(Icons.bookmark_border, size: 26),
+                  ),
+                ],
+              ),
             ),
           ),
           SizedBox(
@@ -128,15 +152,42 @@ class HomeScreen extends StatelessWidget {
             width: double.infinity,
             child: Row(
               children: [
-                IconButton(onPressed: (){}, icon: UiHelper.CustomImage(imageurl: 'person1.png')),
+                IconButton(
+                  onPressed: () {},
+                  icon: UiHelper.CustomImage(imageurl: 'person1.png'),
+                ),
                 SizedBox(width: 5),
-                UiHelper.CustomText(text: 'Liked by', color: Colors.white,fontfamily: 'inter', fontsize: 13, fontweight: FontWeight.w400),
-                SizedBox(width: 4,),
-                UiHelper.CustomText(text: 'kieron_d', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w600),
-                SizedBox(width: 4,),
-                UiHelper.CustomText(text: 'and', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w400),
-                SizedBox(width: 4,),
-                UiHelper.CustomText(text: '44,686 others', color: Colors.white,fontfamily: 'inter', fontsize: 12, fontweight: FontWeight.w600),
+                UiHelper.CustomText(
+                  text: 'Liked by',
+                  color: Colors.white,
+                  fontfamily: 'inter',
+                  fontsize: 13,
+                  fontweight: FontWeight.w400,
+                ),
+                SizedBox(width: 4),
+                UiHelper.CustomText(
+                  text: 'kieron_d',
+                  color: Colors.white,
+                  fontfamily: 'inter',
+                  fontsize: 12,
+                  fontweight: FontWeight.w600,
+                ),
+                SizedBox(width: 4),
+                UiHelper.CustomText(
+                  text: 'and',
+                  color: Colors.white,
+                  fontfamily: 'inter',
+                  fontsize: 12,
+                  fontweight: FontWeight.w400,
+                ),
+                SizedBox(width: 4),
+                UiHelper.CustomText(
+                  text: '44,686 others',
+                  color: Colors.white,
+                  fontfamily: 'inter',
+                  fontsize: 12,
+                  fontweight: FontWeight.w600,
+                ),
               ],
             ),
           ),
@@ -147,11 +198,17 @@ class HomeScreen extends StatelessWidget {
               width: double.infinity,
               child: Row(
                 children: [
-                  UiHelper.CustomText(text: 'kieron_d The game in Japan was amazing and I want \nto share some photos', color: Colors.white, fontsize: 13, fontweight: FontWeight.normal)
+                  UiHelper.CustomText(
+                    text:
+                        'kieron_d The game in Japan was amazing and I want \nto share some photos',
+                    color: Colors.white,
+                    fontsize: 13,
+                    fontweight: FontWeight.normal,
+                  ),
                 ],
               ),
             ),
-          )
+          ),
         ],
       ),
     );

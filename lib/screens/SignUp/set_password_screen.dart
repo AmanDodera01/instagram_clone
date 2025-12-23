@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:instagram_clone/screens/SignIn/sign_up_phone_screen.dart';
+import 'package:instagram_clone/screens/SignUp/save_login_screen.dart';
+import 'package:instagram_clone/screens/SignUp/sign_up_phone_screen.dart';
+import 'package:instagram_clone/screens/login/login.dart';
 
 import '../../widgets/uihelper.dart';
-import '../login/login.dart';
 
-class SignUpEmailScreen extends StatelessWidget {
-  TextEditingController emailcontroller = TextEditingController();
+class SetPasswordScreen extends StatelessWidget {
+  TextEditingController passwordcontroller = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +16,7 @@ class SignUpEmailScreen extends StatelessWidget {
           onPressed: () {
             Navigator.push(
               context,
-              MaterialPageRoute(builder: (context) => Login()),
+              MaterialPageRoute(builder: (context) => SignUpPhoneScreen()),
             );
           },
           icon: Icon(Icons.arrow_back_ios),
@@ -27,7 +28,7 @@ class SignUpEmailScreen extends StatelessWidget {
             children: [
               SizedBox(width: 20),
               Text(
-                'What’s your email address?',
+                'Create a password',
                 style: TextStyle(
                   fontSize: 16,
                   fontFamily: 'inter',
@@ -37,12 +38,12 @@ class SignUpEmailScreen extends StatelessWidget {
               ),
             ],
           ),
-          SizedBox(height: 10),
+          SizedBox(height: 20),
           Row(
             children: [
               SizedBox(width: 20),
               Text(
-                'Enter the email address on which you can be \ncontacted. No one will see this on your profile.',
+                'Create a password with at least 6 letters or \nnumbers. It should be something that others can’t \nguess.',
                 style: TextStyle(
                   fontSize: 13,
                   fontFamily: 'inter',
@@ -61,9 +62,9 @@ class SignUpEmailScreen extends StatelessWidget {
               borderRadius: BorderRadius.circular(5),
             ),
             child: UiHelper.CustomTextField(
-              controller: emailcontroller,
-              text: "Email address",
-              tohide: false,
+              controller: passwordcontroller,
+              text: "Password",
+              tohide: true,
               textinputtype: TextInputType.emailAddress,
             ),
           ),
@@ -72,14 +73,19 @@ class SignUpEmailScreen extends StatelessWidget {
             height: 44,
             width: 360,
             decoration: BoxDecoration(
-              color: Color(0XFF3897F0),
+              color: Color(0XFF263BF5),
               borderRadius: BorderRadius.circular(10),
             ),
             child: ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute(builder: (context) => SaveLoginScreen()),
+                );
+              },
               style: ElevatedButton.styleFrom(
                 foregroundColor: Colors.white,
-                backgroundColor: Color(0XFF3897F0),
+                backgroundColor: Color(0XFF263BF5),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadiusGeometry.circular(10),
                 ),
@@ -88,29 +94,6 @@ class SignUpEmailScreen extends StatelessWidget {
             ),
           ),
           SizedBox(height: 20),
-          Container(
-            height: 44,
-            width: 360,
-            decoration: BoxDecoration(
-              border: Border.all(color: Colors.grey),
-              borderRadius: BorderRadius.circular(30),
-            ),
-            child: TextButton(
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => SignUpPhoneScreen()),
-                );
-              },
-              style: TextButton.styleFrom(
-                foregroundColor: Colors.white,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadiusGeometry.circular(10),
-                ),
-              ),
-              child: Text('Sign up with phone number'),
-            ),
-          ),
         ],
       ),
       floatingActionButton: Padding(

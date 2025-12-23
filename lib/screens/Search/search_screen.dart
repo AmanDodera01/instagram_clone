@@ -125,7 +125,6 @@ class SearchScreen extends StatelessWidget {
                       fontweight: FontWeight.w600,
                     ),
                   ],
-
                 ),
               ),
               SizedBox(width: 5),

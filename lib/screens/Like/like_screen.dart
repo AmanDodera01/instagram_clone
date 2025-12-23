@@ -13,19 +13,17 @@ class LikeScreen extends StatelessWidget {
       child: Scaffold(
         appBar: AppBar(
           bottom: TabBar(
-              indicatorColor: Colors.white,
-              indicatorSize: TabBarIndicatorSize.tab,
-              unselectedLabelColor: Colors.grey,
-              labelColor: Colors.white,
-              tabs: [
-            Tab(text: 'Following'),
-            Tab(text: 'You'),
-          ]),
+            indicatorColor: Colors.white,
+            indicatorSize: TabBarIndicatorSize.tab,
+            unselectedLabelColor: Colors.grey,
+            labelColor: Colors.white,
+            tabs: [
+              Tab(text: 'Following'),
+              Tab(text: 'You'),
+            ],
+          ),
         ),
-        body: TabBarView(children: [
-          FollowingScreen(),
-          YouScreen(),
-        ]),
+        body: TabBarView(children: [FollowingScreen(), YouScreen()]),
       ),
     );
   }

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:instagram_clone/screens/SignIn/sign_up_phone_screen.dart';
-import 'package:instagram_clone/screens/Signup/signup_screen.dart';
 import '../../widgets/uihelper.dart';
+import '../SignUp/sign_up_phone_screen.dart';
 import '../bottomnav/bottom_nav_screen.dart';
 
 class Login extends StatelessWidget {
@@ -62,36 +61,7 @@ class Login extends StatelessWidget {
                 ),
               ],
             ),
-            // SizedBox(
-            //   height: 10,
-            // ),
-            // Text(
-            //   "OR",
-            //   style: TextStyle(fontFamily: 'inter',color: Colors.grey,fontSize: 12, fontWeight: FontWeight.w400),
-            // ),
             SizedBox(height: 10),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Text(
-                  "Don't have an account?",
-                  style: TextStyle(
-                    fontFamily: 'inter',
-                    fontSize: 14,
-                    color: Colors.white,
-                  ),
-                ),
-                UiHelper.CustomeTextbutton(
-                  text: "Sign Up",
-                  callback: () {
-                    Navigator.pushReplacement(
-                      context,
-                      MaterialPageRoute(builder: (context) => SignupScreen()),
-                    );
-                  },
-                ),
-              ],
-            ),
           ],
         ),
       ),
